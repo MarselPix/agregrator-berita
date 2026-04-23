@@ -1,0 +1,24 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class Berita extends Model
+{
+    use HasFactory;
+
+    protected $fillable = [
+        'judul',
+        'deskripsi',
+        'link',
+        'author',
+        'kategori',
+        'tanggal_publish',
+    ];
+
+    protected $casts = [
+        'tanggal_publish' => 'datetime',
+    ];
+}
